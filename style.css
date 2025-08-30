@@ -1,0 +1,125 @@
+/*Página*/
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+/*Corpo da página*/
+body {
+    margin: 0;
+    height: 100vh;
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #1a1a1a;
+    background-image: 
+    linear-gradient(45deg, rgba(255,255,255,0.05) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(255,255,255,0.05) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, rgba(255,255,255,0.05) 75%),
+    linear-gradient(-45deg, transparent 75%, rgba(255,255,255,0.05) 75%);
+    background-size: 40px 40px;
+    background-position: 0 0, 0 20px, 20px -20px, -20px 0px;
+    color: #e0e0e0;
+    font-family: "Orbitron", sans-serif;
+    padding: 20px;
+
+}
+
+/* Layout */
+.container {
+  display: flex;
+  gap: 40px;
+  width: 100%;
+  max-width: 1200px;
+  margin-top: 30px;
+}
+
+/* Coluna esquerda*/
+.menu {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Botões do menu */
+.btn {
+  width: 250px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  border: 2px solid #555;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: 600;
+  text-decoration: none;
+  padding-left: 20px;
+  transition: all 0.25s ease;
+  color: #e0e0e0;
+  background: linear-gradient(145deg, #222, #1a1a1a);
+  box-shadow: inset 0 0 10px #000, 0 0 10px rgba(0,255,255,0.1);
+}
+
+/*passar por cima dos botões com o mouse*/
+.btn:hover {
+  transform: translateX(6px) scale(1.05);
+  box-shadow: 0px 6px 16px rgba(0,0,0,0.4), 0 0 10px #0ff;
+  color: #0ff;
+}
+
+/* Coluna direita*/
+.paper {
+  flex: 2;
+  position: relative;
+  background: linear-gradient(160deg, #2a2a2a, #1c1c1c);
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 
+    inset 0 0 15px #000,
+    inset 0 0 5px #555,
+    0 0 20px rgba(0, 255, 255, 0.2);
+  font-size: 1.15rem;
+  line-height: 1.7;
+  min-height: 250px;
+}
+
+/* textura elegante*/
+  background-image: 
+    repeating-linear-gradient(
+      90deg,
+      rgba(255,255,255,0.05) 0px,
+      rgba(255,255,255,0.05) 1px,
+      transparent 1px,
+      transparent 3px
+    );
+
+/*título do painel e uns efeitos de sombreamento*/
+.paper h2 {
+  font-family: "Orbitron", sans-serif;
+  margin-bottom: 15px;
+  color: #00e5ff;
+  text-transform: uppercase;
+  text-shadow: 0 0 6px #00e5ff, 0 0 12px #00bcd4;
+}
+
+  /*texto de descrição no painel*/
+.paper p {
+  font-size: 1.1rem;
+  color: #ccc;
+}
+
+/* para telas ou janelas menores*/
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .btn {
+    width: 90%;
+  }
+  .paper {
+    width: 100%;
+  }
+}
